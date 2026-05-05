@@ -1,0 +1,132 @@
+/* Ensure everything is centered and aligned */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #a8e6cf, #dcedc1); /* soft nature gradient */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  /* Keep header aligned */
+  h1 {
+    color: #2e7d32;
+    font-size: 2.5em;
+    margin: 20px 0;
+    text-align: center;
+  }
+  
+  /* Navigation bar alignment */
+  #channel-header {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: linear-gradient(to right, #4caf50, #81c784);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Channel description styling */
+  #channel-description {
+    max-width: 800px;
+    text-align: center;
+    margin: 20px auto;
+    font-size: 1.1em;
+    color: #2e7d32;
+    line-height: 1.6;
+    background: #ffffffcc;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Footer alignment */
+  footer {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    background: #2e7d32;
+    color: #fff;
+    width: 100%;
+  }
+  #coffee-section {
+    text-align: center;
+    margin: 40px auto;
+  }
+  
+  .coffee-btn {
+    background: #ffdd00;
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, background 0.3s;
+  }
+  
+  .coffee-btn:hover {
+    background: #ffe44d;
+    transform: scale(1.05);
+  }
+  
+  /* Make images and sections adapt to screen size */
+img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Responsive grid for gallery */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+  }
+  
+  /* Adjust text and spacing for smaller screens */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2em;
+    }
+  
+    #channel-header {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    #channel-description, #signup-section {
+      width: 90%;
+      font-size: 1em;
+    }
+  
+    .upload-btn {
+      width: 90%;
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 1.6em;
+    }
+  
+    #channel-header button {
+      width: 100%;
+      margin-bottom: 8px;
+    }
+  
+    #signup-form input, #signup-form button {
+      font-size: 0.9em;
+    }
+  }
+  
+  
+  

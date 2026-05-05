@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌿 Nature Gallery</title>
+  <link rel="stylesheet" href="/CSS/style.css">
+  <!-- Font Awesome for social media icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+  <h1>🌿 Nature Gallery</h1>
+
+  <!-- Channel Header Navigation -->
+  <div id="channel-header">
+    <button>Images</button>
+    <button>Video</button>
+    <button>Music</button>
+    <button>Editorial</button>
+    <button>3D</button>
+    <button>Studios</button>
+    <button>AI Data Licensing</button>
+    <button>Business Solutions</button>
+    <button>AI Tools</button>
+  </div>
+
+  <!-- Channel Description -->
+  <section id="channel-description">
+    <p>
+      🌿 Welcome to <strong>Nature Gallery</strong> — where Earth’s beauty meets creativity. 
+      Discover stunning landscapes, vibrant wildlife, and inspiring stories captured in photo and video. 
+      Share your own creations and be part of a community celebrating the wonders of our planet. 🌍✨
+    </p>
+  </section>
+
+  <!-- Upload Section -->
+  <label class="upload-btn">
+    Upload Photos & Videos
+    <input type="file" accept="image/*,video/*" multiple id="fileInput">
+  </label>
+
+  <!-- Gallery -->
+  <div class="gallery" id="gallery"></div>
+
+ <!-- Sign-Up Section -->
+<section id="signup-section">
+    <h2>Join Our Community</h2>
+    <form id="signup-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+  
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+  
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+  
+      <button type="submit">Sign Up</button>
+    </form>
+    <!-- Confirmation message (hidden by default) -->
+    <p id="signup-message" style="display:none; color:#2e7d32; font-weight:bold; margin-top:15px;">
+      ✅ Thank you for signing up! Welcome to Nature Gallery 🌿
+    </p>
+  </section>
+  
+  <!-- Buy Me a Coffee Section -->
+  <section id="coffee-section">
+    <h2>Support Us</h2>
+    <a href="https://www.buymeacoffee.com/yourusername" target="_blank" class="coffee-btn">
+      ☕ Buy Me a Coffee
+    </a>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Pio</p>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <script src="/JavaScript/script.js"></script>
+</body>
+</html>
